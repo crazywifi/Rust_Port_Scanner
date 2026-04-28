@@ -1,0 +1,9 @@
+[package]
+name = "port_scanner"
+version = "0.1.0"
+edition = "2021"
+description = "A fast TCP port scanner with nmap-style output"
+
+[[bin]]
+name = "port_scanner"
+path = "src/main.rs"
